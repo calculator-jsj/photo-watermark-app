@@ -1,0 +1,25 @@
+# virtualenv
+venv/
+.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# build/dist
+dist/
+build/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# submission artifacts
+submission_assets/
+submission.pdf
